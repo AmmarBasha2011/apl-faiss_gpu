@@ -24,7 +24,7 @@ pip install faiss-gpu
 
 ## الكلمات اللي بتضيفها
 
-**3998 عنصراً عربياً** (الدوال: 3807، الثوابت: 191).
+**3997 عنصراً عربياً** (الدوال: 3806، الثوابت: 191).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -3584,7 +3584,6 @@ pip install faiss-gpu
 | `فيس_كونتريب_ي_مينس_بالانسيد_تريتون_فوسيد_كاب_أول_باس` | `faiss.contrib.e_means.balanced_triton.FusedCap.first_pass` | دالة |
 | `فيس_كونتريب_ي_مينس_بالانسيد_تريتون_فوسيد_كاب_راوند` | `faiss.contrib.e_means.balanced_triton.FusedCap.round` | دالة |
 | `فيس_كونتريب_ي_مينس_بالانسيد_تريتون_فوسيد_كاب_ورك` | `faiss.contrib.e_means.balanced_triton.FusedCap.work` | دالة |
-| `فيس_كونتريب_ي_مينس_بالانسيد_ديستريبوتيد_سيليكت_كاب_روس` | `faiss.contrib.e_means.balanced_distributed.select_cap_rows` | دالة |
 | `فيس_كونتريب_ي_مينس_بالانسيد_ريسيب_ريسولف_بالانسيد_ريسيب` | `faiss.contrib.e_means.balanced_recipe.resolve_balanced_recipe` | دالة |
 | `فيس_كونتريب_ي_مينس_بالانسيد_ريسيب_فاليدات_حجم_باند` | `faiss.contrib.e_means.balanced_recipe.validate_size_band` | دالة |
 | `فيس_كونتريب_ي_مينس_بالانسيد_ريسيب_قسّم_يبوتشس` | `faiss.contrib.e_means.balanced_recipe.split_epochs` | دالة |
