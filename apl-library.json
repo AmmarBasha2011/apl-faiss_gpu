@@ -1,20 +1,20 @@
 {
-  "name": "faiss_gpu",
-  "package": "faiss-gpu",
-  "version": "1.0.0",
-  "title": "مكتبة faiss_gpu — مكتبة faiss للغة APL للغة APL",
-  "description": "مكتبة faiss للغة APL. كلمات عربية للغة APL تلف حزمة faiss.",
-  "entry": "faiss_gpu_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "faiss-gpu"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "faiss_gpu"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-faiss_gpu"
+ "name": "faiss_gpu",
+ "package": "faiss-gpu",
+ "version": "1.0.0",
+ "title": "مكتبة faiss_gpu للغة APL",
+ "description": "مكتبة faiss للغة APL. كلمات عربية للغة APL تلف حزمة faiss.",
+ "entry": "faiss_gpu_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "faiss-gpu"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "faiss_gpu"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-faiss_gpu"
 }
